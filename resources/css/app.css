@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        background-color: #f3f4f6;
+        color: #1f2937;
+    }
+}
+
+@layer components {
+    .card {
+        background-color: white;
+        border-radius: 0.5rem;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    .text-dark {
+        color: #1f2937 !important;
+    }
+
+    .bg-card {
+        background-color: #ffffff;
+    }
+}
+
+/* Amélioration du contraste */
+.text-gray-600 {
+    color: #4b5563 !important;
+}
+
+.text-gray-700 {
+    color: #374151 !important;
+}
+
+.text-gray-800 {
+    color: #292a2c !important;
+}
+
+.text-gray-900 {
+    color: #151920 !important;
+}
+
+/* Styles pour la sidebar */
+.bg-blue-800 {
+    background-color: #1e40af !important;
+}
+
+.bg-blue-700 {
+    background-color: #1d4ed8 !important;
+}
+
+.sidebar {
+    background: linear-gradient(135deg, #143388 0%, #2853e2 100%);
+}
+
+.sidebar a {
+    color: #ffffff !important;
+}
+
+.sidebar a:hover {
+    background-color: #2563eb !important;
+}
